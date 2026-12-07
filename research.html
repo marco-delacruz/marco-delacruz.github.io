@@ -57,6 +57,11 @@
       flex-wrap: wrap;
       gap: 8px 16px;
     }
+    .zenodo-stats {
+      color: var(--muted);
+      font-size: 0.88rem;
+      white-space: nowrap;
+    }
   </style>
 </head>
 
@@ -109,12 +114,13 @@
           regimes and school-system efficiency, using administrative data and international assessments (e.g., PISA, ECE). Methods: non-parametric frontier estimation (DEA, FDH,
           conditional and Benefit-of-the-Doubt estimators), composite indicators
           and regularised SEM. Current projects: the
-          <a href="projects.html#research-projects">IIAS Governance Index</a>
+          <a href="https://igi-index.org">IIAS Governance Index</a>
           and non-cognitive skills and mathematics achievement across Europe.</p>
 
           <div class="paper-links">
             <a href="#education-paper">Related education paper</a>
-            <a href="#pisa-paper">PISA preprint</a>
+            <a href="#pisa-paper">PISA article</a>
+            <a href="#igi-report">Governance Index report</a>
           </div>
         </article>
 
@@ -158,7 +164,7 @@
           the European Parliamentary Research Service (EPRS) and Cedefop.</p>
 
           <div class="paper-links">
-            <a href="#ai-paper">Related working paper</a>
+            <a href="#ai-paper">Related article</a>
           </div>
         </article>
 
@@ -197,6 +203,22 @@
       <a href="index.html">Home</a>
     </div>
   </footer>
+
+  <script>
+    // Live view/download counts for entries with a "zenodo:" number in _data/publications.yml.
+    document.querySelectorAll('.zenodo-stats[data-zenodo]').forEach(function (el) {
+      fetch('https://zenodo.org/api/records/' + el.dataset.zenodo)
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (rec) {
+          var st = rec && rec.stats;
+          if (!st) return;
+          var n = function (x) { return Number(x || 0).toLocaleString('en'); };
+          el.textContent = ' · ' + n(st.unique_views) + ' views · ' + n(st.unique_downloads) + ' downloads';
+          el.hidden = false;
+        })
+        .catch(function () {});
+    });
+  </script>
 
 </body>
 </html>

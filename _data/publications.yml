@@ -10,12 +10,23 @@
 #    link:    optional — DOI or web link (the title becomes clickable)
 #    details: authors, year, journal, status ... (<em>italics</em> ok)
 #    anchor:  optional — only needed if another page links to it
+#    zenodo:  optional — Zenodo record number; shows live views/downloads
 #
 #  Keep the double quotes around the text.
 # ===============================================================
 
 # ---------- PEER-REVIEWED ARTICLES  (newest first) ----------
 articles:
+  - title: "Non-cognitive skills and mathematics achievement across Europe: Evidence from PISA 2022."
+    link: "https://doi.org/10.1186/s40536-026-00338-2"
+    details: "De la Cruz, M., & Mergoni, A. (2026). Large-scale Assessments in Education, 14, 65."
+    anchor: pisa-paper
+
+  - title: "The Future of Literature Reviews within Public Administration: Traditional Reviews and Computational Reviews Compared."
+    link: "https://www.sciencedirect.com/science/article/pii/S004016252600435X"
+    details: "De la Cruz, M., & Roehl, B. U. (2026). Technological Forecasting and Social Change."
+    anchor: ai-paper
+
   - title: "Unlocking the Value of Data Governance in Developing Countries: A Framework for Public Administration."
     link: "https://doi.org/10.1002/isd2.70043"
     details: "De la Cruz, M., Tan, E., Muñoz, P., & Casas, C. (2025). The Electronic Journal of Information Systems in Developing Countries, 91(6), e70043."
@@ -51,21 +62,23 @@ working_papers:
     link: "https://doi.org/10.21203/rs.3.rs-10089721/v1"
     details: "Mergoni, A., De la Cruz, M., Nicaise, I., & Ruelens, A. Under revision"
 
-  - title: "The Future of Literature Reviews within Public Administration: Traditional Reviews and Computational Reviews Compared."
-    details: "De la Cruz, M., & Roehl, B. U. Under revision"
-    anchor: ai-paper
-
-  - title: "Non-Cognitive Skills and Mathematics Achievement Across Europe: Evidence from PISA 2022."
-    link: "https://doi.org/10.21203/rs.3.rs-10057962/v1"
-    details: "De la Cruz, M., & Mergoni, A. Preprint available"
-    anchor: pisa-paper
-
   - title: "“Under the carpet”: Application of the “Intertwined Approach” to understand farmers’ organisation in commercialisation exchanges."
     details: "De la Cruz, M., & Santos, D. Work in progress"
 
 
 # ---------- REPORTS, POLICY & CONFERENCE CONTRIBUTIONS ----------
 reports:
+  - title: "IIAS Governance Index 2026: Results report."
+    link: "https://igi-index.org/assets/IGI_2026_Results_Report.pdf"
+    details: "De la Cruz, M. (2026). Brussels: International Institute of Administrative Sciences · <a href=\"https://igi-index.org\">igi-index.org</a>"
+    anchor: igi-report
+
+  - title: "IIAS Governance Index 2026: Pillar and composite scores for 175 countries (Version 1.0) [Data set]."
+    link: "https://doi.org/10.5281/zenodo.23135200"
+    details: "De la Cruz, M. (2026). Zenodo."
+    zenodo: 23135200
+    anchor: igi-data
+
   - title: "Más allá de la productividad, resistir bajo presión climática: Evidencia comparativa sobre transiciones agroecológicas en la agricultura familiar."
     link: "https://oi-files-cng-v2-prod.s3.eu-west-2.amazonaws.com/peru.oxfam.org/s3fs-public/Publicaci%C3%B3n%20-%20M%C3%A1s%20all%C3%A1%20de%20la%20productividad%20-digital.pdf?VersionId=tZHkdQlATuVQcSGBdaScFiALOvwGauzJ"
     details: "Oxfam Peru · Research report · Spanish"

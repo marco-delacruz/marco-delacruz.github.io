@@ -14,3 +14,4 @@
 
 /* Bibliographic entries use a compact, consistent reading rhythm. */
 .output-section{padding:27px 0}.output-section>h2{font-size:clamp(1.55rem,2.8vw,2.05rem);margin-bottom:18px}.output-section .publication{max-width:none;padding:13px 0}.output-section .publication h3{font:600 1rem/1.5 system-ui,-apple-system,sans-serif;margin:0 0 4px}.output-section .publication .citation-meta{font-size:.94rem;line-height:1.55;margin:0 0 5px}.output-section .paper-links{font-size:.9rem;line-height:1.4}.output-section .publication:last-child{padding-bottom:3px}
+.resource-link+.resource-link{margin-left:18px}
