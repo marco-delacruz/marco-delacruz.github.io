@@ -1,0 +1,53 @@
+# Checks your ORCID record every Monday. If it lists a paper (with a DOI)
+# that is not on the website yet, this opens a pull request adding it to
+# _data/publications.yml. Review it on GitHub and press "Merge" to publish,
+# or close it and add the DOI to scripts/orcid-ignore.txt to skip it for good.
+# You can also run it any time: Actions tab -> "ORCID publication sync" -> Run workflow.
+name: ORCID publication sync
+
+on:
+  schedule:
+    - cron: "17 6 * * 1"   # Mondays, 06:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Look for new works on ORCID
+        id: sync
+        run: echo "added=$(python scripts/orcid_sync.py)" >> "$GITHUB_OUTPUT"
+
+      - name: Prepare pull request text
+        if: steps.sync.outputs.added != '0'
+        run: |
+          {
+            echo "New works found on ORCID and added to \`_data/publications.yml\`:"
+            echo
+            cat orcid-sync-summary.md
+            echo
+            echo "Check the wording (you can edit the file in this pull request), then **Merge** to publish."
+            echo "Not wanted? Close this pull request and add the DOI to \`scripts/orcid-ignore.txt\`."
+          } > pr-body.md
+          rm orcid-sync-summary.md
+
+      - name: Open pull request
+        if: steps.sync.outputs.added != '0'
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: orcid-sync
+          delete-branch: true
+          add-paths: _data/publications.yml
+          commit-message: "Add new publications from ORCID"
+          title: "New publications from ORCID (${{ steps.sync.outputs.added }})"
+          body-path: pr-body.md

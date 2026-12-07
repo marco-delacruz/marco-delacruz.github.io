@@ -1,0 +1,96 @@
+# ===============================================================
+#  YOUR PUBLICATIONS — the Research page is built from this file.
+#
+#  To add something new: copy an existing block (the lines from
+#  "- title:" down to "details:"), paste it at the TOP of the right
+#  section, and change the text. Save/commit — the site updates
+#  itself in a minute or two. No HTML needed.
+#
+#    title:   the paper title
+#    link:    optional — DOI or web link (the title becomes clickable)
+#    details: authors, year, journal, status ... (<em>italics</em> ok)
+#    anchor:  optional — only needed if another page links to it
+#
+#  Keep the double quotes around the text.
+# ===============================================================
+
+# ---------- PEER-REVIEWED ARTICLES  (newest first) ----------
+articles:
+  - title: "Unlocking the Value of Data Governance in Developing Countries: A Framework for Public Administration."
+    link: "https://doi.org/10.1002/isd2.70043"
+    details: "De la Cruz, M., Tan, E., Muñoz, P., & Casas, C. (2025). The Electronic Journal of Information Systems in Developing Countries, 91(6), e70043."
+
+  - title: "Assessing the performance of Peruvian education system from a governance perspective."
+    link: "https://doi.org/10.1016/j.seps.2024.101891"
+    details: "De la Cruz, M., & Mergoni, A. (2024). Socio-Economic Planning Sciences, 93, 101891."
+    anchor: education-paper
+
+  - title: "Beyond institutional bricolage: An ‘intertwining approach’ to understanding the transition towards agroecology in Peru."
+    link: "https://doi.org/10.1016/j.ecolecon.2021.107091"
+    details: "De la Cruz, M., & Dessein, J. (2021). Ecological Economics, 187, 107091."
+    anchor: agroecology-paper
+
+  - title: "Ideología política y actitudes hacia la minería en el Perú: entre el crecimiento económico, el respeto por las formas de vida tradicionales y el ambientalismo."
+    link: "https://revistaliberabit.edu.pe/index.php/Liberabit/article/view/307"
+    details: "Rottenbacher de Rojas, J. M., & De la Cruz Sánchez, M. (2012). LIBERABIT, 18(1), 83–96."
+
+
+# ---------- BOOK ----------
+book:
+  - title: "Navigating performance complexity: Governance systems and education outcomes in Peru."
+    link: "https://lirias.kuleuven.be/handle/20.500.12942/727790"
+    details: "De la Cruz, M. (2025). KU Leuven · ISBN 9789075376746"
+
+
+# ---------- WORKING PAPERS & FORTHCOMING WORK ----------
+working_papers:
+  - title: "Finding Policies that Work."
+    details: "De la Cruz, M., & Mergoni, A. Book chapter · Forthcoming"
+
+  - title: "Long-Term Persistence of Income Poverty: Evidence from Belgium."
+    link: "https://doi.org/10.21203/rs.3.rs-10089721/v1"
+    details: "Mergoni, A., De la Cruz, M., Nicaise, I., & Ruelens, A. Under revision"
+
+  - title: "The Future of Literature Reviews within Public Administration: Traditional Reviews and Computational Reviews Compared."
+    details: "De la Cruz, M., & Roehl, B. U. Under revision"
+    anchor: ai-paper
+
+  - title: "Non-Cognitive Skills and Mathematics Achievement Across Europe: Evidence from PISA 2022."
+    link: "https://doi.org/10.21203/rs.3.rs-10057962/v1"
+    details: "De la Cruz, M., & Mergoni, A. Preprint available"
+    anchor: pisa-paper
+
+  - title: "“Under the carpet”: Application of the “Intertwined Approach” to understand farmers’ organisation in commercialisation exchanges."
+    details: "De la Cruz, M., & Santos, D. Work in progress"
+
+
+# ---------- REPORTS, POLICY & CONFERENCE CONTRIBUTIONS ----------
+reports:
+  - title: "Más allá de la productividad, resistir bajo presión climática: Evidencia comparativa sobre transiciones agroecológicas en la agricultura familiar."
+    link: "https://oi-files-cng-v2-prod.s3.eu-west-2.amazonaws.com/peru.oxfam.org/s3fs-public/Publicaci%C3%B3n%20-%20M%C3%A1s%20all%C3%A1%20de%20la%20productividad%20-digital.pdf?VersionId=tZHkdQlATuVQcSGBdaScFiALOvwGauzJ"
+    details: "Oxfam Peru · Research report · Spanish"
+    anchor: oxfam-report
+
+  - title: "Master’s in Public Management Quality Assurance Report."
+    details: "De la Cruz, M. (2022). Bahrain Institute of Public Administration · BIPA/2018/MPM/E/025/S1"
+
+  - title: "Sustainable Development Goals in European Public Administration Institutes: Mainstreaming or Decoupling?"
+    link: "https://unpan.un.org/sites/default/files/Toolkits/Toolkit%20-Ch/Report%20on%20Changing%20Mindsets.pdf"
+    details: "Thijs, N., Troupin, S., & De la Cruz, M. (2021). Chapter 14 in UN DESA/DPIDG (Ed.), <em>Changing Mindsets to Realize the 2030 Agenda for Sustainable Development</em> (pp. 149–153). United Nations."
+
+  - title: "Training and awareness-raising for the Sustainable Development Goals."
+    details: "Sahraoui, S., Troupin, S., & De la Cruz, M. (2020). IIAS written statement submitted to the 19th session of the United Nations Committee of Experts in Public Administration."
+
+  - title: "Personas refugiadas hoy en Costa Rica: sus voces, retos y oportunidades."
+    link: "https://www.acnur.org/fileadmin/Documentos/Publicaciones/2012/8985.pdf"
+    details: "Duque, V., Araya, M. A., & De la Cruz, M. (2012). United Nations High Commissioner for Refugees · San José, Costa Rica."
+
+  - title: "Applying a Non-Parametric “Benefit of the Doubt” Approach for Identifying Low-Quality Responses in Online Panels."
+    link: "https://cros.ec.europa.eu/system/files/2025-02/Book%20of%20Abstracts%20-%20NTTS%202025%20-%2027.02.25.pdf"
+    details: "De la Cruz, M., De Keulenaer, F., Bankowska, K., & Tsiortas, A. (2025). New Techniques and Technologies for Official Statistics (NTTS) · Conference contribution."
+    anchor: conference
+
+  - title: "Exploring a Non-Parametric “Benefit of the Doubt” Approach for Identifying Low-Quality Responses in Probability and Non-Probability Online Panel Surveys."
+    link: "https://aapor.confex.com/aapor/2025/meetingapp.cgi/Paper/4449"
+    details: "Poster · AAPOR 80th Annual Conference · 14–16 May 2025 · St. Louis, USA."
+    anchor: aapor-2025

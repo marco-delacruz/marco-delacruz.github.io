@@ -1,0 +1,19 @@
+{%- comment -%}
+  Renders one list of publications from _data/publications.yml.
+  Usage: {% include publication-list.html items=site.data.publications.articles %}
+{%- endcomment -%}
+{%- for p in include.items %}
+      <article class="publication"{% if p.anchor %} id="{{ p.anchor }}"{% endif %}>
+        <h3>
+          {%- if p.link %}
+          <a href="{{ p.link }}">{{ p.title }}</a>
+          {%- else %}
+          {{ p.title }}
+          {%- endif %}
+        </h3>
+
+        <p class="citation-meta">
+          {{ p.details }}
+        </p>
+      </article>
+{% endfor -%}
