@@ -19,12 +19,12 @@
 articles:
   - title: "Non-cognitive skills and mathematics achievement across Europe: Evidence from PISA 2022."
     link: "https://doi.org/10.1186/s40536-026-00338-2"
-    details: "De la Cruz, M., & Mergoni, A. (2026). Large-scale Assessments in Education, 14, 65."
+    details: "De la Cruz, M., & Mergoni, A. (2026). Large-scale Assessments in Education, 14(1), 65."
     anchor: pisa-paper
 
-  - title: "The Future of Literature Reviews within Public Administration: Traditional Reviews and Computational Reviews Compared."
-    link: "https://www.sciencedirect.com/science/article/pii/S004016252600435X"
-    details: "De la Cruz, M., & Roehl, B. U. (2026). Technological Forecasting and Social Change."
+  - title: "A future-proof perspective for academic authorship in systematic literature reviews."
+    link: "https://doi.org/10.1016/j.techfore.2026.124958"
+    details: "De la Cruz, M., Roehl, U. B. U., & Mergoni, A. (2027). Technological Forecasting and Social Change, 236, 124958."
     anchor: ai-paper
 
   - title: "Unlocking the Value of Data Governance in Developing Countries: A Framework for Public Administration."
@@ -50,13 +50,13 @@ articles:
 book:
   - title: "Navigating performance complexity: Governance systems and education outcomes in Peru."
     link: "https://lirias.kuleuven.be/handle/20.500.12942/727790"
-    details: "De la Cruz, M. (2025). KU Leuven · ISBN 9789075376746"
+    details: "De la Cruz, M. (2025). KU Leuven, ISBN 9789075376746"
 
 
 # ---------- WORKING PAPERS & FORTHCOMING WORK ----------
 working_papers:
   - title: "Finding Policies that Work."
-    details: "De la Cruz, M., & Mergoni, A. Book chapter · Forthcoming"
+    details: "De la Cruz, M., & Mergoni, A. Book chapter, forthcoming"
 
   - title: "Long-Term Persistence of Income Poverty: Evidence from Belgium."
     link: "https://doi.org/10.21203/rs.3.rs-10089721/v1"
@@ -70,7 +70,7 @@ working_papers:
 reports:
   - title: "IIAS Governance Index 2026: Results report."
     link: "https://igi-index.org/assets/IGI_2026_Results_Report.pdf"
-    details: "De la Cruz, M. (2026). Brussels: International Institute of Administrative Sciences · <a href=\"https://igi-index.org\">igi-index.org</a>"
+    details: "De la Cruz, M. (2026). Brussels: International Institute of Administrative Sciences. <a href=\"https://igi-index.org\">https://igi-index.org</a>"
     anchor: igi-report
 
   - title: "IIAS Governance Index 2026: Pillar and composite scores for 175 countries (Version 1.0) [Data set]."
@@ -81,11 +81,11 @@ reports:
 
   - title: "Más allá de la productividad, resistir bajo presión climática: Evidencia comparativa sobre transiciones agroecológicas en la agricultura familiar."
     link: "https://oi-files-cng-v2-prod.s3.eu-west-2.amazonaws.com/peru.oxfam.org/s3fs-public/Publicaci%C3%B3n%20-%20M%C3%A1s%20all%C3%A1%20de%20la%20productividad%20-digital.pdf?VersionId=tZHkdQlATuVQcSGBdaScFiALOvwGauzJ"
-    details: "Oxfam Peru · Research report · Spanish"
+    details: "Oxfam Peru, Research report, Spanish"
     anchor: oxfam-report
 
   - title: "Master’s in Public Management Quality Assurance Report."
-    details: "De la Cruz, M. (2022). Bahrain Institute of Public Administration · BIPA/2018/MPM/E/025/S1"
+    details: "De la Cruz, M. (2022). Bahrain Institute of Public Administration, BIPA/2018/MPM/E/025/S1"
 
   - title: "Sustainable Development Goals in European Public Administration Institutes: Mainstreaming or Decoupling?"
     link: "https://unpan.un.org/sites/default/files/Toolkits/Toolkit%20-Ch/Report%20on%20Changing%20Mindsets.pdf"
@@ -96,14 +96,14 @@ reports:
 
   - title: "Personas refugiadas hoy en Costa Rica: sus voces, retos y oportunidades."
     link: "https://www.acnur.org/fileadmin/Documentos/Publicaciones/2012/8985.pdf"
-    details: "Duque, V., Araya, M. A., & De la Cruz, M. (2012). United Nations High Commissioner for Refugees · San José, Costa Rica."
+    details: "Duque, V., Araya, M. A., & De la Cruz, M. (2012). United Nations High Commissioner for Refugees, San José, Costa Rica."
 
   - title: "Applying a Non-Parametric “Benefit of the Doubt” Approach for Identifying Low-Quality Responses in Online Panels."
     link: "https://cros.ec.europa.eu/system/files/2025-02/Book%20of%20Abstracts%20-%20NTTS%202025%20-%2027.02.25.pdf"
-    details: "De la Cruz, M., De Keulenaer, F., Bankowska, K., & Tsiortas, A. (2025). New Techniques and Technologies for Official Statistics (NTTS) · Conference contribution."
+    details: "De la Cruz, M., De Keulenaer, F., Bankowska, K., & Tsiortas, A. (2025). New Techniques and Technologies for Official Statistics (NTTS), Conference contribution."
     anchor: conference
 
   - title: "Exploring a Non-Parametric “Benefit of the Doubt” Approach for Identifying Low-Quality Responses in Probability and Non-Probability Online Panel Surveys."
     link: "https://aapor.confex.com/aapor/2025/meetingapp.cgi/Paper/4449"
-    details: "Poster · AAPOR 80th Annual Conference · 14–16 May 2025 · St. Louis, USA."
+    details: "Poster, AAPOR 80th Annual Conference, 14–16 May 2025, St. Louis, USA."
     anchor: aapor-2025

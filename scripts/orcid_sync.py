@@ -129,7 +129,7 @@ def entry_for(work):
     details = (authors + " " if authors else "") + (f"({year})." if year else "")
     if kind in ("posted-content", "preprint"):
         section = "working_papers"
-        details += " Preprint" + (f" · {venue}" if venue else "")
+        details += " Preprint" + (f", {venue}" if venue else "")
     else:
         section = "articles" if kind in ("journal-article", "") else "reports"
         if venue:
