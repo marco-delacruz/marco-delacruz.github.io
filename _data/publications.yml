@@ -55,6 +55,10 @@ book:
 
 # ---------- WORKING PAPERS & FORTHCOMING WORK ----------
 working_papers:
+  - title: "Non-Cognitive Skills and Mathematics Achievement AcrossEurope: Evidence from PISA 2022."
+    link: "https://doi.org/10.21203/rs.3.rs-10057962/v1"
+    details: "Cruz, M. D. L., & Mergoni, A. (2026). Preprint"
+
   - title: "Finding Policies that Work."
     details: "De la Cruz, M., & Mergoni, A. Book chapter, forthcoming"
 
@@ -68,6 +72,10 @@ working_papers:
 
 # ---------- REPORTS, POLICY & CONFERENCE CONTRIBUTIONS ----------
 reports:
+  - title: "Más allá de la productividad, resistir bajo presión climática: Evidencia comparativa sobre transiciones agroecológicas en la agricultura familiar altoandina."
+    link: "https://doi.org/10.13140/rg.2.2.36610.44480"
+    details: "(2026). Oxfam."
+
   - title: "IIAS Governance Index 2026: Results report."
     link: "https://igi-index.org/assets/IGI_2026_Results_Report.pdf"
     details: "De la Cruz, M. (2026). Brussels: International Institute of Administrative Sciences. <a href=\"https://igi-index.org\">https://igi-index.org</a>"
